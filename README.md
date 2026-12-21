@@ -177,3 +177,9 @@ If img2obj is useful to you, you can support its continued development:
 ## License
 
 [MIT](LICENSE)
+
+
+## Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=Parkeriver/img2obj&type=Date)](https://star-history.com/#Parkeriver/img2obj&Date)
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
